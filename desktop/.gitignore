@@ -1,0 +1,7 @@
+node_modules/
+target/
+recordings/
+dist/
+.env
+.env.*
+!.env.example

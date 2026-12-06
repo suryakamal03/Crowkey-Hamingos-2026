@@ -1,0 +1,26 @@
+{
+  "levels": [
+    {
+      "key": "read_only",
+      "label": "Read only",
+      "scopes": ["https://www.googleapis.com/auth/gmail.readonly"]
+    },
+    {
+      "key": "read_draft",
+      "label": "Read and draft",
+      "scopes": [
+        "https://www.googleapis.com/auth/gmail.readonly",
+        "https://www.googleapis.com/auth/gmail.compose"
+      ]
+    },
+    {
+      "key": "read_draft_send",
+      "label": "Read, draft and send",
+      "scopes": [
+        "https://www.googleapis.com/auth/gmail.readonly",
+        "https://www.googleapis.com/auth/gmail.compose",
+        "https://www.googleapis.com/auth/gmail.send"
+      ]
+    }
+  ]
+}
